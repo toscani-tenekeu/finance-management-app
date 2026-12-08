@@ -185,4 +185,4 @@ Avant la production, utilisez HTTPS, protégez SSH, limitez les ports exposés, 
 
 ## Licence
 
-Distribué sous licence [MIT](LICENSE).
+Finance Management App est un logiciel libre sous [licence MIT](LICENSE).
